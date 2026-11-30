@@ -1,0 +1,61 @@
+# Deploys the Trust Poker beta web client to GitHub Pages.
+#
+# The repository holds only the built app (site/) and the name of the release whose
+# asset zk.tar carries the ZK artifacts (zk-release.txt). The large files never enter
+# git history: this workflow downloads zk.tar, checks its sha256, unpacks it under
+# zk/ next to the app and deploys the result. The app itself checks every file again
+# against zk/manifest.json, whose sha256 is pinned in config.json.
+name: Deploy Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - name: Assemble site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="$(tr -d '[:space:]' < zk-release.txt)"
+          mkdir -p _site /tmp/zk
+          cp -a site/. _site/
+          gh release download "$tag" --pattern 'zk.tar' --pattern 'zk.tar.sha256' --dir /tmp/zk
+          (cd /tmp/zk && sha256sum --check --strict zk.tar.sha256)
+          tar -xf /tmp/zk/zk.tar -C _site --no-same-owner
+          test -f _site/zk/manifest.json
+          if [ -f _site/config.json ]; then
+            want="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["zk"]["manifestSha256"])' _site/config.json)"
+            got="$(sha256sum _site/zk/manifest.json | cut -d' ' -f1)"
+            [ "$want" = "$got" ] || { echo "zk/manifest.json sha256 $got != config.json $want"; exit 1; }
+          fi
+          find _site -type l -print -quit | grep -q . && { echo "symlinks are not allowed"; exit 1; } || true
+          du -sh _site
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
