@@ -221,7 +221,11 @@
     "keys": "beta",
     "artifactBaseUrl": "https://russkiy78.github.io/trust-poker-beta/zk/"
   },
+  "names": {
+    "registry": "0xF5bb3474B682779AaaC77c7A083F45a8286134E4",
+    "startBlock": 74947788
+  },
   "build": {
-    "commit": "f197c424e9cc"
+    "commit": "49fafffa68bc"
   }
 }
