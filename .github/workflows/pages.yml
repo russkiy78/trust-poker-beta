@@ -10,6 +10,8 @@ name: Deploy Pages
 on:
   push:
     branches: [main]
+    # README changes (download links of a new release) do not redeploy the site.
+    paths: ['site/**', 'zk-release.txt', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
