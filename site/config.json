@@ -80,12 +80,12 @@
     "rpcUrl": "https://testnet-rpc.plasma.to",
     "explorer": "https://testnet.plasmascan.to",
     "deployer": "0xe4785763ba397cb0B564C0a863FE3c7c570136b5",
-    "startBlock": 40302972,
-    "core": "0x2c5d8C3a2347B1090Bae4700713c8B6bACa99C71",
-    "bank": "0xA3A693946C8EFb1969c6e21Db6eB6924ef5E96f7",
+    "startBlock": 40309073,
+    "core": "0x009B9af7810176642A98951e9EaDBd73ce1CCDc0",
+    "bank": "0x26C6a4b1eC073258D0f7975C3AC90AD1A0AcaAEF",
     "treasury": "0x68483fDF9BE189D48e4af712DB6b7842E85023BD",
     "token": "0xE67Fb267022cBA8064Dd388CC2FED724F3120D9D",
-    "cardTable": "0x368DAB502a490468992C4bE2EFe2a736682A635d",
+    "cardTable": "0xB930eCF50FA510A6F409fb46FE2c6a7d4C25D450",
     "multiDecryptSizes": [
       2,
       5,
@@ -95,192 +95,201 @@
     "eip712Name": "TrustPoker",
     "eip712Version": "1",
     "verifiers": {
-      "keyProof": "0x4159911259834E2eB686552C4138FFCBAABc4967",
-      "keyEscrow": "0xFbe39A113AEcE766d784c42644b3Aae3833ECCA5",
-      "shuffleMask": "0x0276fCaf6cBaA222A12E35E8Fff5fa58379AEFbF",
-      "shuffleApplyMid": "0x0778f38626F9e759C2a3B691939ee5fdDDB2F24d",
-      "shuffleApplyLast": "0x3521E7d3Cda1262F1247b62f008F294690c0F80E",
-      "deckCommit": "0x930185065b7639AF9664d8D7DF0B90fa1A0DAe20",
-      "multiDecrypt2": "0xb69F4AD4DE4Ca8Ee2174F175673163F6539fBD2a",
-      "multiDecrypt5": "0x5a8881e188227AE2F8cDF8c20Ae0EDC56CaBc4b7",
-      "multiDecrypt16": "0x39B93279171875115943D8DB185dd2FfA34A0aa0"
+      "keyProof": "0xEBDe18679DE9Df6e29F81d95c5230dADc610ed59",
+      "keyEscrow": "0x18FaD04d5A315Ed98e30Ca2461Fc7689C508A5A4",
+      "shuffleMask": "0x8e4Ca1040C029C0AF6933656cB141b820b64d02d",
+      "shuffleApplyMid": "0x507B340ed8C1f6C4A62E9b87471C7d9922DC296D",
+      "shuffleApplyLast": "0xb587b46AFe85757a616E749e2cFbC94d958b2291",
+      "deckCommit": "0x2bFa2b9855BC67ad4Da19f3Fea4b0E749184579b",
+      "multiDecrypt2": "0x4A458461f24103141948D4e336d17AffE7EA1656",
+      "multiDecrypt5": "0xeA33e4FAdFFD4CC7803a28D56B4a7328F2faA6C7",
+      "multiDecrypt16": "0x3B6823fb70188194FcB5B748AD7D95DbE806595f"
     },
     "libraries": {
-      "SeatsLib": "0xcF1cBdc1073000E0303c3BC05E3664EEc6507270",
-      "ViewLib": "0x4f271E55D4aC96AE0811886729c37548A296197A",
-      "SettlementLib": "0x49fC88dD02e122cc65FE3cF86850e449bfBa5163",
-      "CryptoLib": "0xc8694Af0bDa18dfdD971FE0D76768Cf76eA78A90",
-      "BettingLib": "0x3325727f6C9f7c3bEB6024f7F4d618f602220b58",
-      "HandLib": "0xB67572B92D8043F8Bd37cd125C42207C42ff89e8",
-      "RecoveryLib": "0xc6821439D3124479E3711a75BF4fF1551355309c"
+      "PrepLib": "0x5d3676283B042Fa535CF1c744AcE4922dD6E8642",
+      "ViewLib": "0x76C2d88792527A5D2558869c4Cd8a3225056F050",
+      "SettlementLib": "0xb1d4dB6A7fF924ddFA361f4401253A2DE8C7bf27",
+      "CryptoLib": "0x5624Dac0512e660F91f0dB8d48f6B470D43Eaed9",
+      "BettingLib": "0xD97DE65724da32bCD0496ef754096F73A5CAB53f",
+      "SeatsLib": "0x8E86C7AFC3D144992c0c67e1A4953F435f3e1aE4",
+      "HandLib": "0x4E0F20acFC100d265875e0Ab16d4869D9906bbB3",
+      "RecoveryLib": "0xE3Fa4975E6a737a4e5D6cA63b803EAA23A0FC84a"
     },
     "reusedLibraries": [],
     "transactions": [
       {
-        "contract": "SeatsLib",
-        "address": "0xcF1cBdc1073000E0303c3BC05E3664EEc6507270",
-        "hash": "0xf1be77fe4b9794f664c237d71f83d6cb8cd792e720e964d91809facb658b5f7c",
-        "blockNumber": 40302972,
-        "gasUsed": 2716785,
+        "contract": "PrepLib",
+        "address": "0x5d3676283B042Fa535CF1c744AcE4922dD6E8642",
+        "hash": "0x7c20b36fdef74484a8c6c9bc36bf30d042141618e6845c62850b9563bd444b48",
+        "blockNumber": 40309073,
+        "gasUsed": 3285433,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "ViewLib",
-        "address": "0x4f271E55D4aC96AE0811886729c37548A296197A",
-        "hash": "0xa3a3a3d5bc5a1dbd585f2cb0a53f74bfbf3849e2ed26a2c91090afcb6650da8d",
-        "blockNumber": 40302974,
+        "address": "0x76C2d88792527A5D2558869c4Cd8a3225056F050",
+        "hash": "0x37555d33f97382e559c8ceb3776989c3c1a7d59eafb1a433d5fd3d54f927ab89",
+        "blockNumber": 40309075,
         "gasUsed": 2288812,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "SettlementLib",
-        "address": "0x49fC88dD02e122cc65FE3cF86850e449bfBa5163",
-        "hash": "0x1016cb76ea7cf643cf3b875b87ab2c5d8cf170dd7df3636a8ce3fe58c80a2067",
-        "blockNumber": 40302976,
-        "gasUsed": 2475592,
+        "address": "0xb1d4dB6A7fF924ddFA361f4401253A2DE8C7bf27",
+        "hash": "0xb8cc15961a44ccfdec594b934dca5f3e0b392ba16c390fd7d10aed695276fe9a",
+        "blockNumber": 40309077,
+        "gasUsed": 2475604,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "CryptoLib",
-        "address": "0xc8694Af0bDa18dfdD971FE0D76768Cf76eA78A90",
-        "hash": "0x021f16b5105064588938882ffb9095396cb4dc95fedc9659b859ca2987404f37",
-        "blockNumber": 40302977,
+        "address": "0x5624Dac0512e660F91f0dB8d48f6B470D43Eaed9",
+        "hash": "0x799ea2f8a6d88aff4cd749a5c5b7af4594ab980f84c9d31bb9052d84fc6976f2",
+        "blockNumber": 40309079,
         "gasUsed": 4510347,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "BettingLib",
-        "address": "0x3325727f6C9f7c3bEB6024f7F4d618f602220b58",
-        "hash": "0x4fa5197e39536dcab5deafd7044d704bff104624c808d23687cafec236274ae0",
-        "blockNumber": 40302979,
+        "address": "0xD97DE65724da32bCD0496ef754096F73A5CAB53f",
+        "hash": "0x851d8e40bcb4dbafe535beb891c9854d8339e71f8612078cbdb9042aed4b3c86",
+        "blockNumber": 40309080,
         "gasUsed": 2320914,
         "effectiveGasPrice": "10000007"
       },
       {
+        "contract": "SeatsLib",
+        "address": "0x8E86C7AFC3D144992c0c67e1A4953F435f3e1aE4",
+        "hash": "0xdabd6a776316c50186fbe7c09c58454ec7d8f585c722cc2782987dc414c28833",
+        "blockNumber": 40309082,
+        "gasUsed": 2716785,
+        "effectiveGasPrice": "10000007"
+      },
+      {
         "contract": "HandLib",
-        "address": "0xB67572B92D8043F8Bd37cd125C42207C42ff89e8",
-        "hash": "0x029d4d2b3a0a040581d39118e24d8f4f9ea0cf8d413658d7b7c7bc57325190e5",
-        "blockNumber": 40302981,
-        "gasUsed": 3467968,
+        "address": "0x4E0F20acFC100d265875e0Ab16d4869D9906bbB3",
+        "hash": "0xb311139b84e50904298076caacc90aab2adbe06fb2b472ad92b0c3725b1bf203",
+        "blockNumber": 40309084,
+        "gasUsed": 3501796,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "RecoveryLib",
-        "address": "0xc6821439D3124479E3711a75BF4fF1551355309c",
-        "hash": "0xc850ed142d5beacd7792cf4aaa19e7ee1db05841327aa48ca0d1545eefedc46e",
-        "blockNumber": 40302983,
+        "address": "0xE3Fa4975E6a737a4e5D6cA63b803EAA23A0FC84a",
+        "hash": "0x9c76dc447bae34e23f780305f44d7630313556e3001585350636479db39e3b50",
+        "blockNumber": 40309086,
         "gasUsed": 3150463,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "KeyProofVerifier",
-        "address": "0x4159911259834E2eB686552C4138FFCBAABc4967",
-        "hash": "0x9f6248bb26085d1cc0720eefbb498c1b2100b483ec6913d44711feb043014d34",
-        "blockNumber": 40302985,
+        "address": "0xEBDe18679DE9Df6e29F81d95c5230dADc610ed59",
+        "hash": "0x7e915f228b95385ac03a9398b7de196848b213b2d4d4a80ec4489491e82adc90",
+        "blockNumber": 40309088,
         "gasUsed": 385537,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "KeyEscrowVerifier",
-        "address": "0xFbe39A113AEcE766d784c42644b3Aae3833ECCA5",
-        "hash": "0x4b301fdf86045c8ee71c72f4beb07f1c317b5c21b604c7287eb1c809962169f5",
-        "blockNumber": 40302987,
+        "address": "0x18FaD04d5A315Ed98e30Ca2461Fc7689C508A5A4",
+        "hash": "0x759f33a4e55c3c428d36e8ac146cd3b6dd7333c7cedae4e87a33421102d950e5",
+        "blockNumber": 40309090,
         "gasUsed": 1573041,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "ShuffleMaskVerifier",
-        "address": "0x0276fCaf6cBaA222A12E35E8Fff5fa58379AEFbF",
-        "hash": "0x5432a288e6eb687dab68eaedcee2b4a4f4f83e7cf7af7f12e16904012f60264d",
-        "blockNumber": 40302988,
+        "address": "0x8e4Ca1040C029C0AF6933656cB141b820b64d02d",
+        "hash": "0xa4ae9fc2d864615b54da33be9b4f0dcf7fe421df832e9f50a08216daf013c435",
+        "blockNumber": 40309091,
         "gasUsed": 385537,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "ShuffleApplyMidVerifier",
-        "address": "0x0778f38626F9e759C2a3B691939ee5fdDDB2F24d",
-        "hash": "0xd406fb00da1ca14149f3d78a79d81653a1f5f9c14c470b85959f0384f5e3180f",
-        "blockNumber": 40302990,
+        "address": "0x507B340ed8C1f6C4A62E9b87471C7d9922DC296D",
+        "hash": "0xa1dc89cfdb705594492470701919b2cf0510911aba5ca1b33b01ee7efe71fbb5",
+        "blockNumber": 40309093,
         "gasUsed": 385765,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "ShuffleApplyLastVerifier",
-        "address": "0x3521E7d3Cda1262F1247b62f008F294690c0F80E",
-        "hash": "0x056efb948b60f3feba00f886392cb60209183e628d8e5b25deb39e77824cccd6",
-        "blockNumber": 40302992,
+        "address": "0xb587b46AFe85757a616E749e2cFbC94d958b2291",
+        "hash": "0x740f51a7aa33e4449289d77bc91ddfa876a525fab85b8a1e8c1c213b54f764a7",
+        "blockNumber": 40309095,
         "gasUsed": 5150396,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "DeckCommitVerifier",
-        "address": "0x930185065b7639AF9664d8D7DF0B90fa1A0DAe20",
-        "hash": "0x124ccf5339c17225744065b2880e131ed64db3bc721957b2e46b4357866e289e",
-        "blockNumber": 40302994,
+        "address": "0x2bFa2b9855BC67ad4Da19f3Fea4b0E749184579b",
+        "hash": "0xee1d49d7b06d316988cb3022b9de444d2e550fca60268f8a41889d590e24d2c3",
+        "blockNumber": 40309097,
         "gasUsed": 5127622,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "MultiDecrypt2Verifier",
-        "address": "0xb69F4AD4DE4Ca8Ee2174F175673163F6539fBD2a",
-        "hash": "0xb66365b5721f25743b5032478fc6b7706ea1e99e4f9184c11e152f36e9f0cf3e",
-        "blockNumber": 40302996,
+        "address": "0x4A458461f24103141948D4e336d17AffE7EA1656",
+        "hash": "0x4aec9169e99b6dd1c77c4e1901b4233524236fa0b5dd6930b2b3b2e83829f285",
+        "blockNumber": 40309099,
         "gasUsed": 547681,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "MultiDecrypt5Verifier",
-        "address": "0x5a8881e188227AE2F8cDF8c20Ae0EDC56CaBc4b7",
-        "hash": "0xffa1a18582d1c6c7f1b3e3e31c2e43b09411f9693195c075d2319b78951871a4",
-        "blockNumber": 40302997,
+        "address": "0xeA33e4FAdFFD4CC7803a28D56B4a7328F2faA6C7",
+        "hash": "0xc533de654548e384f08b11148548df050bbe1c9d8f11c0f28c1be46bb3abfb94",
+        "blockNumber": 40309101,
         "gasUsed": 793235,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "MultiDecrypt16Verifier",
-        "address": "0x39B93279171875115943D8DB185dd2FfA34A0aa0",
-        "hash": "0xbdf1d39fcee555d45f87ce5f6568106636055f603c80e5ed4d177d0da30bb15a",
-        "blockNumber": 40302999,
+        "address": "0x3B6823fb70188194FcB5B748AD7D95DbE806595f",
+        "hash": "0xd92965f5da659f853e784b86f672a96551003c8a2d68a16e6a1b5338d36924a2",
+        "blockNumber": 40309102,
         "gasUsed": 1695073,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "CardTable",
-        "address": "0x368DAB502a490468992C4bE2EFe2a736682A635d",
-        "hash": "0x40a4ad25072273cd137bcdca86dbd6b6da1b1a664f8dce09d25f2753b8f7caae",
-        "blockNumber": 40303001,
+        "address": "0xB930eCF50FA510A6F409fb46FE2c6a7d4C25D450",
+        "hash": "0xaabc76cbc7e6aac8ee3c54fe5d5b96cb1203c518521ce248a782d0a1fc2d5383",
+        "blockNumber": 40309104,
         "gasUsed": 1556379,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "TokenBank",
-        "address": "0xA3A693946C8EFb1969c6e21Db6eB6924ef5E96f7",
-        "hash": "0x4ba350b1b0bfacb4e719c375fe37b45f38ceceefae9e4f7265621c372ac7fafd",
-        "blockNumber": 40303003,
+        "address": "0x26C6a4b1eC073258D0f7975C3AC90AD1A0AcaAEF",
+        "hash": "0x2038abf72b9272db7df08ae84cab902f1d9693316f3be14ff41df1ae28e442b0",
+        "blockNumber": 40309106,
         "gasUsed": 862222,
         "effectiveGasPrice": "10000007"
       },
       {
         "contract": "TrustPoker",
-        "address": "0x2c5d8C3a2347B1090Bae4700713c8B6bACa99C71",
-        "hash": "0x0e7eb9e9d10f1fd27b6256b35608dced6144ea7c9d4b1d577940d619e2e34fd3",
-        "blockNumber": 40303005,
-        "gasUsed": 4142979,
+        "address": "0x009B9af7810176642A98951e9EaDBd73ce1CCDc0",
+        "hash": "0xe42ed489d4f970309b7eca74eba9efe803e45b91290efab90ffcc2c53779c511",
+        "blockNumber": 40309108,
+        "gasUsed": 4618940,
         "effectiveGasPrice": "10000007"
       }
     ],
     "totals": {
-      "transactions": 19,
-      "gasUsed": 43536348,
-      "feeWei": "435363784754436",
-      "fee": "0.000435363 XPL"
+      "transactions": 20,
+      "gasUsed": 47331582,
+      "feeWei": "473316151321074",
+      "fee": "0.000473316 XPL"
     },
     "source": {
-      "commit": "26e6ab0e4678d04a9f7d73607fa4fa6dbfaeb439",
+      "commit": "67ea68fe81ea2e22fb8fcaa35a1d86e9eef9f5a6",
       "dirty": false,
       "tool": "forge Version: 1.10.1"
     },
-    "deployedAt": "2026-12-01T15:57:52.852Z"
+    "deployedAt": "2026-12-01T17:39:35.964Z"
   },
   "zk": {
     "baseUrl": "zk/",
@@ -293,7 +302,7 @@
     "startBlock": 40292738
   },
   "build": {
-    "commit": "c7f408524191",
-    "version": "0.4.118"
+    "commit": "459eff338109",
+    "version": "0.4.129"
   }
 }
