@@ -270,7 +270,7 @@
     "startBlock": 40292738
   },
   "build": {
-    "commit": "8018cafe4a2d",
-    "version": "0.4.101"
+    "commit": "e47d0ece50f3",
+    "version": "0.4.103"
   }
 }
