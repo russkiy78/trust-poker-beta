@@ -73,7 +73,7 @@
     ]
   },
   "deployment": {
-    "description": "Trust Poker deployment (protocol v1.0: transparent Σ proofs over BLS12-381, no trusted setup). Not audited: test-network dollars only, never real value.",
+    "description": "Trust Poker deployment (protocol v1.2: transparent Σ proofs over BLS12-381, no trusted setup). Not audited: test-network dollars only, never real value.",
     "networkId": "plasma-testnet",
     "network": "Plasma Testnet",
     "chainId": 9746,
@@ -221,14 +221,88 @@
       "dirty": false,
       "tool": "forge Version: 1.10.1"
     },
-    "deployedAt": "2026-12-02T08:20:25.297Z"
+    "deployedAt": "2026-12-02T08:20:25.297Z",
+    "verification": {
+      "checkedAt": "2026-12-02T09:17:35.295Z",
+      "commit": "63a2b8042965669cfef66ef2df9266f87f902881",
+      "tool": "forge Version: 1.10.1",
+      "sourcify": "https://sourcify.dev/server",
+      "explorer": "https://testnet.plasmascan.to",
+      "contracts": {
+        "PrepLib": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "ViewLib": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "SettlementLib": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "CryptoLib": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "BettingLib": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "SeatsLib": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "HandLib": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "RecoveryLib": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "SigmaVerifier": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "ShuffleVerifier": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "CardTable": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "TokenBank": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        },
+        "TrustPoker": {
+          "bytecode": "match",
+          "sourcify": "exact_match",
+          "explorer": "verified"
+        }
+      }
+    }
   },
   "names": {
     "registry": "0x78715489d6beAAFcBDf5A494999aCe1Af45E13e8",
     "startBlock": 40292738
   },
   "build": {
-    "commit": "cb311b69800b",
-    "version": "0.4.180"
+    "commit": "f1f8107814e0",
+    "version": "0.4.187"
   }
 }
