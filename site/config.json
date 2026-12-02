@@ -321,7 +321,7 @@
     "channel": "trust-poker-lobby"
   },
   "build": {
-    "commit": "c53ec4837360",
-    "version": "0.4.225"
+    "commit": "81d75a1a639b",
+    "version": "0.4.228"
   }
 }
