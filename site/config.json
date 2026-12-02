@@ -301,8 +301,18 @@
     "registry": "0x78715489d6beAAFcBDf5A494999aCe1Af45E13e8",
     "startBlock": 40292738
   },
+  "chat": {
+    "relays": [
+      "wss://relay.damus.io",
+      "wss://nos.lol",
+      "wss://relay.primal.net",
+      "wss://offchain.pub",
+      "wss://nostr.mom"
+    ],
+    "channel": "trust-poker-lobby"
+  },
   "build": {
-    "commit": "4bcf46290f87",
-    "version": "0.4.193"
+    "commit": "1b34478da3ae",
+    "version": "0.4.199"
   }
 }
