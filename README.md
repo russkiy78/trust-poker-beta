@@ -8,15 +8,13 @@ No-Limit Texas Hold'em that runs entirely on a blockchain: the cards are shuffle
 - **Desktop app** for Windows, macOS and Linux:
 
 <!-- downloads:start -->
-**Desktop app 0.4.180** ([release notes](https://github.com/russkiy78/trust-poker-beta/releases/tag/v0.4.180)):
+**Desktop app 0.4.188** ([release notes](https://github.com/russkiy78/trust-poker-beta/releases/tag/v0.4.188)):
 
 | System | Download | Size |
 |---|---|---|
-| **Windows** 10 or 11 (64-bit) | [trust-poker-0.4.180-windows-x64-setup.exe](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.180/trust-poker-0.4.180-windows-x64-setup.exe) (installer) | 2.6 MB |
-| **macOS** with Apple Silicon (M1 and newer) | [trust-poker-0.4.180-macos-arm64.dmg](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.180/trust-poker-0.4.180-macos-arm64.dmg) (disk image) | 2.9 MB |
-| **macOS** with an Intel processor | [trust-poker-0.4.180-macos-x64.dmg](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.180/trust-poker-0.4.180-macos-x64.dmg) (disk image) | 3.2 MB |
-| **Linux**, any distribution (x86-64) | [trust-poker-0.4.180-linux-x86_64.AppImage](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.180/trust-poker-0.4.180-linux-x86_64.AppImage) (AppImage) | 82.5 MB |
-| **Linux**: Debian, Ubuntu, Mint (x86-64) | [trust-poker-0.4.180-linux-amd64.deb](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.180/trust-poker-0.4.180-linux-amd64.deb) (.deb package) | 3.9 MB |
+| **Windows** 10 or 11 (64-bit) | [trust-poker-0.4.188-windows-x64-setup.exe](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.188/trust-poker-0.4.188-windows-x64-setup.exe) (installer) | 2.6 MB |
+| **Linux**, any distribution (x86-64) | [trust-poker-0.4.188-linux-x86_64.AppImage](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.188/trust-poker-0.4.188-linux-x86_64.AppImage) (AppImage) | 82.5 MB |
+| **Linux**: Debian, Ubuntu, Mint (x86-64) | [trust-poker-0.4.188-linux-amd64.deb](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.188/trust-poker-0.4.188-linux-amd64.deb) (.deb package) | 3.9 MB |
 <!-- downloads:end -->
 
 The release notes explain how to install on each system, including the warnings Windows and macOS show for apps that are not signed yet.
