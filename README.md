@@ -5,7 +5,7 @@ No-Limit Texas Hold'em that runs entirely on a blockchain: the cards are shuffle
 ## Play
 
 - **In the browser:** https://russkiy78.github.io/trust-poker-beta/ (a desktop or laptop with Chrome, Edge, Firefox or Brave; 8 GB of memory recommended).
-- **Desktop app** for Windows, macOS and Linux:
+- **Desktop app** for Windows and Linux (on a Mac, play in the browser):
 
 <!-- downloads:start -->
 **Desktop app 0.4.188** ([release notes](https://github.com/russkiy78/trust-poker-beta/releases/tag/v0.4.188)):
@@ -17,7 +17,7 @@ No-Limit Texas Hold'em that runs entirely on a blockchain: the cards are shuffle
 | **Linux**: Debian, Ubuntu, Mint (x86-64) | [trust-poker-0.4.188-linux-amd64.deb](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.188/trust-poker-0.4.188-linux-amd64.deb) (.deb package) | 3.9 MB |
 <!-- downloads:end -->
 
-The release notes explain how to install on each system, including the warnings Windows and macOS show for apps that are not signed yet.
+The release notes explain how to install on each system, including the warning Windows shows for apps that are not signed yet.
 
 ## About the beta
 
