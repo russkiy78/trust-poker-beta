@@ -8,15 +8,15 @@ No-Limit Texas Hold'em that runs entirely on a blockchain: the cards are shuffle
 - **Desktop app** for Windows, macOS and Linux:
 
 <!-- downloads:start -->
-**Desktop app 0.3.89** ([release notes](https://github.com/russkiy78/trust-poker-beta/releases/tag/v0.3.89), [all versions](https://github.com/russkiy78/trust-poker-beta/releases)):
+**Desktop app 0.4.164** ([release notes](https://github.com/russkiy78/trust-poker-beta/releases/tag/v0.4.164), [all versions](https://github.com/russkiy78/trust-poker-beta/releases)):
 
 | System | Download | Size |
 |---|---|---|
-| **Windows** 10 or 11 (64-bit) | [trust-poker-0.3.89-windows-x64-setup.exe](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.3.89/trust-poker-0.3.89-windows-x64-setup.exe) (installer) | 4.4 MB |
-| **macOS** with Apple Silicon (M1 and newer) | [trust-poker-0.3.89-macos-arm64.dmg](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.3.89/trust-poker-0.3.89-macos-arm64.dmg) (disk image) | 5.0 MB |
-| **macOS** with an Intel processor | [trust-poker-0.3.89-macos-x64.dmg](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.3.89/trust-poker-0.3.89-macos-x64.dmg) (disk image) | 5.4 MB |
-| **Linux**, any distribution (x86-64) | [trust-poker-0.3.89-linux-x86_64.AppImage](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.3.89/trust-poker-0.3.89-linux-x86_64.AppImage) (AppImage) | 84.6 MB |
-| **Linux**: Debian, Ubuntu, Mint (x86-64) | [trust-poker-0.3.89-linux-amd64.deb](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.3.89/trust-poker-0.3.89-linux-amd64.deb) (.deb package) | 6.1 MB |
+| **Windows** 10 or 11 (64-bit) | [trust-poker-0.4.164-windows-x64-setup.exe](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.164/trust-poker-0.4.164-windows-x64-setup.exe) (installer) | 2.6 MB |
+| **macOS** with Apple Silicon (M1 and newer) | [trust-poker-0.4.164-macos-arm64.dmg](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.164/trust-poker-0.4.164-macos-arm64.dmg) (disk image) | 2.9 MB |
+| **macOS** with an Intel processor | [trust-poker-0.4.164-macos-x64.dmg](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.164/trust-poker-0.4.164-macos-x64.dmg) (disk image) | 3.1 MB |
+| **Linux**, any distribution (x86-64) | [trust-poker-0.4.164-linux-x86_64.AppImage](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.164/trust-poker-0.4.164-linux-x86_64.AppImage) (AppImage) | 82.4 MB |
+| **Linux**: Debian, Ubuntu, Mint (x86-64) | [trust-poker-0.4.164-linux-amd64.deb](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.4.164/trust-poker-0.4.164-linux-amd64.deb) (.deb package) | 3.8 MB |
 <!-- downloads:end -->
 
 The release notes explain how to install on each system, including the warnings Windows and macOS show for apps that are not signed yet.
