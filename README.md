@@ -1,6 +1,6 @@
 # Trust Poker — beta builds
 
-No-Limit Texas Hold'em that runs entirely on a blockchain: the cards are shuffled and dealt with cryptography and zero-knowledge proofs, so there is no server and no dealer to trust.
+No-Limit Texas Hold'em that runs entirely on a blockchain: the cards are shuffled and dealt with cryptography, and the game contract checks every move, so there is no server and no dealer to trust.
 
 ## Play
 
@@ -23,6 +23,6 @@ The release notes explain how to install on each system, including the warnings 
 
 ## About the beta
 
-- **Arc Testnet only** (chain 5042002). You play with free test USDC from https://faucet.circle.com; nothing here has monetary value.
-- The zero-knowledge proving keys are **beta keys**: one private contribution by the developer on top of a public beacon, not a trusted-setup ceremony. Never use them with real money.
-- This repository holds **build output only**: the web client (`site/`, deployed to GitHub Pages by `.github/workflows/pages.yml`), the cryptographic files (`zk-*` releases, unpacked into the site at deploy time) and the desktop installers (`v*` releases). The source code is not published.
+- **Plasma Testnet** (chain 9746). You play for free test dollars, USDC from https://faucet.circle.com (choose "Plasma Testnet"), and pay the network fees in free test XPL from https://openfaucet.org/ or https://faucet.quicknode.com/plasma. Nothing here has monetary value.
+- The cryptography and the game contract have not been audited: never use them with real money.
+- This repository holds **build output only**: the web client (`site/`, deployed to GitHub Pages by `.github/workflows/pages.yml`) and the desktop installers (releases). The source code is not published.
