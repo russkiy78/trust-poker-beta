@@ -1,12 +1,8 @@
 # Deploys the Trust Poker beta web client to GitHub Pages.
 #
-# The repository holds only the built app (site/). Since protocol v1.0 the client needs no
-# downloaded files. A build of protocol v0.x (a rollback to an older release) also names the
-# release whose asset zk.tar carries its ZK artifacts (zk-release.txt): then this workflow
-# downloads zk.tar, checks its sha256, unpacks it under zk/ next to the app and checks it against
-# the sha256 pinned in config.json, as before.
+# The repository holds only the built app (site/), deployed as it is; symbolic links are refused.
 #
-# Source: scripts/publish/pages.yml of the private repository; scripts/publish-beta.sh writes it
+# Source: scripts/publish/pages.yml of the source repository; scripts/publish-beta.sh writes it
 # here on every publish.
 name: Deploy Pages
 
@@ -14,7 +10,7 @@ on:
   push:
     branches: [main]
     # README changes (download links of a new release) do not redeploy the site.
-    paths: ['site/**', 'zk-release.txt', '.github/workflows/pages.yml']
+    paths: ['site/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -33,26 +29,10 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - name: Assemble site
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           mkdir -p _site
           cp -a site/. _site/
-          if [ -f zk-release.txt ]; then
-            # Protocol v0.x build: its ZK artifacts come from a release asset.
-            tag="$(tr -d '[:space:]' < zk-release.txt)"
-            mkdir -p /tmp/zk
-            gh release download "$tag" --pattern 'zk.tar' --pattern 'zk.tar.sha256' --dir /tmp/zk
-            (cd /tmp/zk && sha256sum --check --strict zk.tar.sha256)
-            tar -xf /tmp/zk/zk.tar -C _site --no-same-owner
-            test -f _site/zk/manifest.json
-            if [ -f _site/config.json ]; then
-              want="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["zk"]["manifestSha256"])' _site/config.json)"
-              got="$(sha256sum _site/zk/manifest.json | cut -d' ' -f1)"
-              [ "$want" = "$got" ] || { echo "zk/manifest.json sha256 $got != config.json $want"; exit 1; }
-            fi
-          fi
           find _site -type l -print -quit | grep -q . && { echo "symlinks are not allowed"; exit 1; } || true
           du -sh _site
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
