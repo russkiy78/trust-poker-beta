@@ -8,13 +8,13 @@ No-Limit Texas Hold'em that runs entirely on a blockchain: the cards are shuffle
 - **Desktop app** for Windows and Linux (on a Mac, play in the browser):
 
 <!-- downloads:start -->
-**Desktop app 0.5.16** ([release notes](https://github.com/russkiy78/trust-poker-beta/releases/tag/v0.5.16)):
+**Desktop app 0.5.29** ([release notes](https://github.com/russkiy78/trust-poker-beta/releases/tag/v0.5.29)):
 
 | System | Download | Size |
 |---|---|---|
-| **Windows** 10 or 11 (64-bit) | [trust-poker-0.5.16-windows-x64-setup.exe](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.5.16/trust-poker-0.5.16-windows-x64-setup.exe) (installer) | 2.7 MB |
-| **Linux**, any distribution (x86-64) | [trust-poker-0.5.16-linux-x86_64.AppImage](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.5.16/trust-poker-0.5.16-linux-x86_64.AppImage) (AppImage) | 82.5 MB |
-| **Linux**: Debian, Ubuntu, Mint (x86-64) | [trust-poker-0.5.16-linux-amd64.deb](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.5.16/trust-poker-0.5.16-linux-amd64.deb) (.deb package) | 4.0 MB |
+| **Windows** 10 or 11 (64-bit) | [trust-poker-0.5.29-windows-x64-setup.exe](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.5.29/trust-poker-0.5.29-windows-x64-setup.exe) (installer) | 2.7 MB |
+| **Linux**, any distribution (x86-64) | [trust-poker-0.5.29-linux-x86_64.AppImage](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.5.29/trust-poker-0.5.29-linux-x86_64.AppImage) (AppImage) | 82.6 MB |
+| **Linux**: Debian, Ubuntu, Mint (x86-64) | [trust-poker-0.5.29-linux-amd64.deb](https://github.com/russkiy78/trust-poker-beta/releases/download/v0.5.29/trust-poker-0.5.29-linux-amd64.deb) (.deb package) | 4.0 MB |
 <!-- downloads:end -->
 
 The release notes explain how to install on each system, including the warning Windows shows for apps that are not signed yet.
