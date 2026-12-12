@@ -22,5 +22,4 @@ The release notes explain how to install on each system, including the warning W
 ## About the beta
 
 - **Plasma Testnet** (chain 9746). You play for free test dollars, USDC from https://faucet.circle.com (choose "Plasma Testnet"), and pay the network fees in free test XPL from https://openfaucet.org/ or https://faucet.quicknode.com/plasma. Nothing here has monetary value.
-- The cryptography and the game contract have not been audited: never use them with real money.
 - This repository holds **build output only**: the web client (`site/`, deployed to GitHub Pages by `.github/workflows/pages.yml`) and the desktop installers (releases). The source code is not published.
