@@ -1,1 +1,0 @@
-export{t as secp256k1}from"./secp256k1-CRLh2Diy.js";
