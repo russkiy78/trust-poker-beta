@@ -643,7 +643,7 @@
     }
   },
   "build": {
-    "commit": "6b8f16cf922b",
-    "version": "0.7.56"
+    "commit": "a57df0db6304",
+    "version": "0.7.58"
   }
 }
