@@ -21,5 +21,6 @@ The release notes explain how to install on each system, including the warning W
 
 ## About the beta
 
-- **Plasma Testnet** (chain 9746). You play for free test dollars, USDC from https://faucet.circle.com (choose "Plasma Testnet"), and pay the network fees in free test XPL from https://openfaucet.org/ or https://faucet.quicknode.com/plasma. Nothing here has monetary value.
-- This repository holds **build output only**: the web client (`site/`, deployed to GitHub Pages by `.github/workflows/pages.yml`) and the desktop installers (releases). The source code is not published.
+- **Test money** is what the app starts with, on Plasma Testnet (chain 9746). You play for free test dollars, USDC from https://faucet.circle.com (choose "Plasma Testnet"), and pay the network fees in free test XPL from https://openfaucet.org/ or https://faucet.quicknode.com/plasma. Test money has no value.
+- **Real money** is on Plasma (chain 9745): the switch at the top of the app changes to it. You play for real dollars (USDT0) and pay the network fees in XPL; what you lose there is gone. The two are kept apart: each has its own tables, game balance, nickname and invites.
+- This repository holds **build output only**: the web client (`site/`, deployed to GitHub Pages by `.github/workflows/pages.yml`) and the desktop installers (releases). The source code is at https://github.com/russkiy78/trust-poker.
